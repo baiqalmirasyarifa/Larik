@@ -375,7 +375,20 @@ textarea.ta1[data-f="q"]{padding:11px 12px;line-height:22px;text-align:left}
 .ak-tl{filter:drop-shadow(0 3px 3px #3a1a1426)}.ak-tl button,.ak-tl button:nth-child(2){transform:none;border:0;border-image:none;border-radius:0;background:var(--cd);color:var(--fg);box-shadow:none;padding:20px 14px 22px;-webkit-mask:var(--sc);mask:var(--sc)}.ak-tl svg{width:28px;height:28px;padding:0;border:0;border-radius:0;transform:none;stroke:var(--ac)}.ak-tl b{color:var(--fg)}.ak-tl small{color:var(--mut)}
 .ak-tc::before{display:none}.ak-ph{transform:none}.ak-ag .ink,.ak-ft .ink{position:static;width:122px;opacity:.92}.ak-rp .ak-yh span{border:0;border-radius:0;padding:0 0 4px;font-weight:400;font-size:12px;letter-spacing:0;text-transform:none;transform:none;color:var(--mut);margin:0}.ak-rp .ak-yh .ink{position:static;margin-left:auto;width:124px}
 .ak-sg{gap:0;padding:0;background:none;border:0;border-bottom:2px dotted var(--ln);border-radius:0;box-shadow:none}.ak-sg button,.ak-sg button:nth-child(2),.ak-sg button:nth-child(3){flex:1;background:none;border:0;border-radius:0;box-shadow:none;transform:none;color:var(--mut);padding:10px 0 12px;position:relative;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:400}.ak-sg button.on{background:none;border:0;box-shadow:none;color:var(--ac);font-weight:700}.ak-sg button::after{display:none}.ak-sg button.on::after{display:block;content:'';position:absolute;inset:auto 16% -2px 16%;height:2px;border:0;border-radius:2px;background:var(--ac);opacity:1}
-</style></head><body>
+</style><style id="ios-full">
+/* iPhone (Home Screen): iOS menghitung layar kurang setinggi status bar, jadi pakai 100vh */
+@supports (-webkit-touch-callout:none){
+@media (display-mode:standalone){
+:root{padding:0}
+html,body{height:100vh;min-height:100vh}
+#app{bottom:auto;height:calc(100vh - 66px - env(safe-area-inset-bottom,0px))}
+.ed #app{bottom:auto;height:100vh}
+nav{top:100vh;bottom:auto;transform:translateY(-100%)}
+#wl,.ov,.bs,.lb,#wl::before,body::after{bottom:auto;height:100vh}
+}
+}
+</style>
+</head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="ink" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="3" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="4" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".85" seed="8" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3.5 0 0 0 2.3" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
 <symbol id="s-bird" viewBox="0 0 100 100"><g filter="url(#ink)" fill="currentColor" fill-rule="evenodd"><path d="M50 8C78 6 94 28 92 52C90 78 68 94 44 92C20 90 6 70 9 46C12 24 28 10 50 8ZM26 52C38 46 46 48 54 52L72 38C70 48 72 56 78 62C66 64 58 62 52 60L40 72C42 62 36 56 26 52ZM21 36a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"/></g></symbol>
 <symbol id="s-sprig" viewBox="0 0 100 100"><g filter="url(#ink)" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 92L48 50M48 50L40 16M48 50L76 32M36 70L64 62M43 36L22 28"/></g></symbol>
