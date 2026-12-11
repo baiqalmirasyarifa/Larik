@@ -404,6 +404,11 @@ nav{padding-bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 }
 </style>
 <style id="tanpa-kedip">#app.an>*{animation:none!important}</style>
+<style id="header-pas">
+/* #app sudah punya padding atas, jadi header jangan didorong turun dua kali */
+#app header{top:calc(-1*env(safe-area-inset-top,0px))}
+.ed #app>.row{margin-left:-18px;margin-right:-18px;padding:12px 18px max(12px,calc(env(safe-area-inset-bottom,0px) - 14px))}
+</style>
 </head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="ink" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="3" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="4" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".85" seed="8" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3.5 0 0 0 2.3" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
 <symbol id="s-bird" viewBox="0 0 100 100"><g filter="url(#ink)" fill="currentColor" fill-rule="evenodd"><path d="M50 8C78 6 94 28 92 52C90 78 68 94 44 92C20 90 6 70 9 46C12 24 28 10 50 8ZM26 52C38 46 46 48 54 52L72 38C70 48 72 56 78 62C66 64 58 62 52 60L40 72C42 62 36 56 26 52ZM21 36a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"/></g></symbol>
