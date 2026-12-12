@@ -47,10 +47,19 @@
       }
     };
   }
+  function readBlob(id) {
+    return tx('blobs', 'readonly', function (s) { return s.get(id); }).then(function (v) {
+      if (!v) return null;
+      if (v instanceof Blob) return v;
+      return new Blob([v.b], { type: v.t || 'image/jpeg' });
+    });
+  }
   var assets = {
     upload: function (blob) {
       var id = Array.from(crypto.getRandomValues(new Uint8Array(12))).map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
-      return tx('blobs', 'readwrite', function (s) { return s.put(blob, id); }).then(function () { return { id: id }; });
+      var put = function (val) { return tx('blobs', 'readwrite', function (s) { return s.put(val, id); }).then(function () { return { id: id }; }); };
+      if (blob.arrayBuffer) return blob.arrayBuffer().then(function (buf) { return put({ t: blob.type || 'image/jpeg', b: buf }); });
+      return put(blob);
     },
     delete: function (id) { return tx('blobs', 'readwrite', function (s) { return s.delete(id); }); }
   };
@@ -82,6 +91,30 @@
   })();
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
 
+
+  // Cadangan tanpa service worker: baca foto langsung dari penyimpanan perangkat
+  var BL = /(?:^|\/)_blob\/([0-9a-f]+)/;
+  var nativeFetch = window.fetch ? window.fetch.bind(window) : null;
+  if (nativeFetch) window.fetch = function (input, init) {
+    var u = typeof input === 'string' ? input : (input && input.url) || '';
+    var m = BL.exec(u);
+    if (!m) return nativeFetch(input, init);
+    return readBlob(m[1]).then(function (b) {
+      return b ? new Response(b, { status: 200, headers: { 'Content-Type': b.type || 'image/jpeg' } }) : new Response('', { status: 404 });
+    });
+  };
+  var urls = {};
+  document.addEventListener('error', function (e) {
+    var el = e.target, tag = el && el.tagName;
+    if (!tag || el.__bf) return;
+    var attr = tag === 'IMG' ? 'src' : (tag === 'image' ? 'href' : null);
+    if (!attr) return;
+    var m = BL.exec(el.getAttribute(attr) || '');
+    if (!m) return;
+    el.__bf = 1;
+    (urls[m[1]] ? Promise.resolve(urls[m[1]]) : readBlob(m[1]).then(function (b) { return b ? (urls[m[1]] = URL.createObjectURL(b)) : null; }))
+      .then(function (u) { if (u) { el.setAttribute(attr, u); if (tag === 'image') el.setAttributeNS('http://www.w3.org/1999/xlink', 'href', u); } }, function () {});
+  }, true);
   window.claude = {
     use: function (name) {
       return swReady.then(function () {

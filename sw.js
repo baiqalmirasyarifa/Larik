@@ -1,4 +1,4 @@
-var V = 'larik-v8', FONTS = 'larik-fonts';
+var V = 'larik-v9', FONTS = 'larik-fonts';
 var PRE = ['./', 'index.html', 'local-runtime.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 
 self.addEventListener('install', function (e) {
@@ -17,7 +17,7 @@ function getBlob(id) {
     r.onerror = function () { res(null); };
     r.onsuccess = function () {
       var q = r.result.transaction('blobs', 'readonly').objectStore('blobs').get(id);
-      q.onsuccess = function () { res(q.result || null); };
+      q.onsuccess = function () { var v = q.result; if (v && !(v instanceof Blob)) v = new Blob([v.b], { type: v.t || 'image/jpeg' }); res(v || null); };
       q.onerror = function () { res(null); };
     };
   });
