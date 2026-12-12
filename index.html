@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8">
+<style>html,body{background:#4a1714}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Larik</title>
 <meta name="description" content="Larik: buku harian pribadi dan scrapbook digital. Datamu tersimpan di perangkatmu sendiri.">
@@ -11,17 +12,17 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1290x2796.png">
-<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1320x2868.png">
-<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1179x2556.png">
-<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1206x2622.png">
-<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1284x2778.png">
-<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1170x2532.png">
-<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1125x2436.png">
-<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1242x2688.png">
-<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="splash/s-828x1792.png">
-<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1242x2208.png">
-<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="splash/s-750x1334.png">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1290x2796.png">
+<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1320x2868.png">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1179x2556.png">
+<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1206x2622.png">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1284x2778.png">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1170x2532.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1125x2436.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1242x2688.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/s-828x1792.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1242x2208.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/s-750x1334.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script src="local-runtime.js"></script>
 <script>try{var t=localStorage.getItem("larik-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -421,7 +422,8 @@ nav{padding-bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 .ed #app>.row{margin-left:-18px;margin-right:-18px;padding:12px 18px max(12px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 </style>
 <style id="boot-css">
-#boot{position:fixed;left:0;right:0;top:0;height:100vh;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;color:#f5ead9;background:radial-gradient(120% 80% at 50% 0%,#6a201b 0%,#4a1714 55%,#3b110f 100%);transition:opacity .45s ease,visibility .45s}
+#boot{position:fixed;left:0;right:0;top:-200px;bottom:-200px;z-index:100;color:#f5ead9;background:linear-gradient(180deg,#6a201b 0,#4a1714 45%,#3b110f 100%);transition:opacity .45s ease,visibility .45s}
+#boot .boot-in{position:absolute;left:0;right:0;top:calc(200px + var(--sh,844px)*.46 - 40px);display:flex;flex-direction:column;align-items:center}
 #boot.off{opacity:0;visibility:hidden;pointer-events:none}
 #boot .boot-t{font:400 64px/1 'Newsreader',Georgia,serif;letter-spacing:.5px;animation:bt-in .7s ease-out both}
 #boot svg{width:150px;height:22px;margin-top:10px;overflow:visible}
@@ -444,7 +446,8 @@ nav{padding-bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 .bk-r{display:flex;justify-content:space-between;gap:10px;padding:8px 2px;border-top:1px dotted var(--ln)}
 </style>
 </head><body>
-<div id="boot" role="status" aria-label="Memuat Larik"><div class="boot-t">Larik</div><svg viewBox="0 0 150 22" aria-hidden="true"><path d="M4 11Q23 -2 42 11T80 11T118 11T146 11"/></svg><div class="boot-s">Menyiapkan ruangmu</div></div>
+<div id="boot" role="status" aria-label="Memuat Larik"><div class="boot-in"><div class="boot-t">Larik</div><svg viewBox="0 0 150 22" aria-hidden="true"><path d="M4 11Q23 -2 42 11T80 11T118 11T146 11"/></svg><div class="boot-s">Menyiapkan ruangmu</div></div></div>
+<script>document.getElementById("boot").style.setProperty("--sh",(screen.height||844)+"px")</script>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="ink" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="3" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="4" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".85" seed="8" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3.5 0 0 0 2.3" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
 <symbol id="s-bird" viewBox="0 0 100 100"><g filter="url(#ink)" fill="currentColor" fill-rule="evenodd"><path d="M50 8C78 6 94 28 92 52C90 78 68 94 44 92C20 90 6 70 9 46C12 24 28 10 50 8ZM26 52C38 46 46 48 54 52L72 38C70 48 72 56 78 62C66 64 58 62 52 60L40 72C42 62 36 56 26 52ZM21 36a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"/></g></symbol>
