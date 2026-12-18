@@ -87,7 +87,7 @@
       if (navigator.serviceWorker.controller) return;
       return new Promise(function (res) { navigator.serviceWorker.addEventListener('controllerchange', res, { once: true }); });
     }).catch(function () {});
-    return Promise.race([go, new Promise(function (r) { setTimeout(r, 4000); })]);
+    return Promise.race([go, new Promise(function (r) { setTimeout(r, 1200); })]);
   })();
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
 
