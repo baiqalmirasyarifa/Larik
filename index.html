@@ -536,10 +536,11 @@ nav{padding-bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 </div></section>
 <nav><button data-v="home"><i><svg viewBox="0 0 24 24"><path d="M3 11.5L12 4l9 7.5"/><path d="M5.5 10.5V20h13v-9.5"/><path d="M10 20v-5.5h4V20"/></svg></i>beranda</button><button data-v="cal"><i><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 17.5h.01M12 17.5h.01" stroke-width="2.2"/></svg></i>kalender</button><button data-v="pick"><i class="fab">+</i></button><button data-v="arsip"><i><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V9"/><path d="M10 13h4"/></svg></i>arsip</button><button data-v="data"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6"/><path d="M5 20c.6-3.8 3.4-6 7-6s6.4 2.2 7 6"/></svg></i>profil</button></nav>
 <style>
-#lk{display:none;position:fixed;inset:0;z-index:200;color:#f5ead9;background:radial-gradient(120% 80% at 50% 0%,#6a201b 0%,#4a1714 55%,#3b110f 100%);font-family:'Newsreader',Georgia,serif;-webkit-user-select:none;user-select:none;touch-action:manipulation;overflow:hidden}
+#lk{display:none;position:fixed;left:0;right:0;top:0;bottom:0;z-index:200;color:#f5ead9;background:linear-gradient(180deg,#6a201b 0,#4a1714 45%,#3b110f 100%);font-family:'Newsreader',Georgia,serif;-webkit-user-select:none;user-select:none;touch-action:manipulation;overflow:hidden}
 #lk.show{display:block}
 #lk::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.5;background:radial-gradient(circle at 15% 85%,#e8836f22 0,#0000 40%),radial-gradient(circle at 90% 10%,#d9a44122 0,#0000 35%)}
-.lk-in{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;padding:calc(20px + env(safe-area-inset-top,0px)) 24px calc(18px + env(safe-area-inset-bottom,0px))}
+#lk.lk-ip{top:-200px;bottom:-200px}#lk.lk-ip .lk-in{top:200px;bottom:auto;height:var(--sh,844px)}
+.lk-in{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;padding:calc(20px + env(safe-area-inset-top,0px)) 24px calc(18px + env(safe-area-inset-bottom,0px))}
 .lk-lg{font:700 12px 'Space Mono',ui-monospace,monospace;letter-spacing:.32em;opacity:.8;padding-top:6px}
 .lk-x{position:absolute;left:18px;top:calc(14px + env(safe-area-inset-top,0px));width:40px;height:40px;border-radius:50%;border:0;background:#f5ead91a;color:#f5ead9;font-size:16px;padding:0}
 .lk-mid{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px 0}
@@ -572,9 +573,10 @@ nav{padding-bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 .lk-rc h3{font:500 24px 'Newsreader',Georgia,serif;margin:0}.lk-rc p{margin:0;font:400 12px/1.6 'Space Mono',ui-monospace,monospace;opacity:.75;max-width:300px}
 .lk-rc input{width:100%;max-width:260px;padding:13px;border-radius:14px;border:1px solid #f5ead955;background:#f5ead914;color:#f5ead9;font:400 16px 'Space Mono',ui-monospace,monospace;text-align:center;color-scheme:dark}
 .lk-rc .lk-go{width:100%;max-width:260px;border:0;border-radius:999px;background:#f5ead9;color:#4a1714;padding:14px;font:700 12px 'Space Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 4px 0 #0000003d}
+.lk-brand{position:absolute;left:0;right:0;top:calc(200px + var(--sh,844px)*.46 - 40px);display:flex;flex-direction:column;align-items:center;opacity:0;pointer-events:none;transition:opacity .4s ease}#lk:not(.lk-ip) .lk-brand{top:calc(46% - 40px)}#lk.lk-pre .lk-brand{opacity:1;transition:none}.lk-brand .lk-bt{font:400 64px/1 'Newsreader',Georgia,serif;letter-spacing:.5px}.lk-brand svg{width:150px;height:22px;margin-top:10px;overflow:visible}.lk-brand path{fill:none;stroke:#e8806c;stroke-width:3;stroke-linecap:round}.lk-brand .lk-bs{margin-top:46px;font:400 11px/1 'Space Mono',ui-monospace,monospace;letter-spacing:.28em;text-transform:uppercase;color:#c99a8e}
 #lk.lk-pre .lk-in{opacity:0}#lk.lk-go .lk-in{animation:lkin .55s cubic-bezier(.2,.7,.2,1) both}@keyframes lkin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}#lk.lk-cv .lk-lg{visibility:hidden}.lk-cvm{display:none;position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font:700 22px 'Space Mono',ui-monospace,monospace;letter-spacing:.5em;padding-left:.5em;opacity:.85}#lk.lk-cv .lk-cvm{display:block}
 #lk.lk-cv .lk-d,#lk.lk-cv .lk-pad,#lk.lk-cv .lk-fg,#lk.lk-cv .lk-s,#lk.lk-cv .lk-e,#lk.lk-cv h2,#lk.lk-cv .lk-x{visibility:hidden}
-@media(max-height:720px){.lk-k{width:64px;height:64px;font-size:24px}.lk-pad{grid-template-columns:repeat(3,64px);gap:6px 18px}.lk-d{margin:16px 0 4px}}
+#lk.lk-sm .lk-k{width:64px;height:64px;font-size:24px}#lk.lk-sm .lk-pad{grid-template-columns:repeat(3,64px);gap:6px 18px}#lk.lk-sm .lk-d{margin:16px 0 4px}
 @media(prefers-reduced-motion:reduce){.lk-d.lk-sh{animation:none}}
 </style>
 <script>
@@ -593,14 +595,17 @@ function kb(n){var o=OR[n];return'<button type="button" class="lk-k" data-d="'+n
 for(var n=1;n<=9;n++)keys+=kb(n);
 keys+='<button type="button" class="lk-k lk-ph" tabindex="-1" aria-hidden="true"></button>'+kb(0)+'<button type="button" class="lk-k lk-bk" data-b="1" aria-label="Hapus"><svg viewBox="0 0 24 24"><path d="M9 6h11a1 1 0 011 1v10a1 1 0 01-1 1H9l-6-6 6-6z"/><path d="M13 10l4 4M17 10l-4 4"/></svg></button>';
 var dots='';for(var q=0;q<4;q++)dots+='<i><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#s-spark"/></svg></i>';
-el.innerHTML='<div class="lk-in"><button class="lk-x" type="button" aria-label="Batal" hidden>✕</button><div class="lk-lg">LARIK</div><div class="lk-cvm">LARIK</div><div class="lk-mid"><h2 id="lkt"></h2><p class="lk-s" id="lks"></p><div class="lk-d" id="lkd">'+dots+'</div><p class="lk-e" id="lke" aria-live="polite"></p></div><div class="lk-pad" id="lkp">'+keys+'</div><div class="lk-fg"><button type="button" id="lkf">Lupa PIN?</button></div></div><div class="lk-rc" id="lkr"></div>';
+el.innerHTML='<div class="lk-brand" aria-hidden="true"><div class="lk-bt">Larik</div><svg viewBox="0 0 150 22"><path d="M4 11Q23 -2 42 11T80 11T118 11T146 11"/></svg><div class="lk-bs">Menyiapkan ruangmu</div></div><div class="lk-in"><button class="lk-x" type="button" aria-label="Batal" hidden>✕</button><div class="lk-lg">LARIK</div><div class="lk-cvm">LARIK</div><div class="lk-mid"><h2 id="lkt"></h2><p class="lk-s" id="lks"></p><div class="lk-d" id="lkd">'+dots+'</div><p class="lk-e" id="lke" aria-live="polite"></p></div><div class="lk-pad" id="lkp">'+keys+'</div><div class="lk-fg"><button type="button" id="lkf">Lupa PIN?</button></div></div><div class="lk-rc" id="lkr"></div>';
 document.body.appendChild(el);
 var $=function(s){return el.querySelector(s)},mode='unlock',buf='',tmp='',cb=null,locked=false,busy=false,hid=0,cov=false,tm=null;
 function render(){var d=el.querySelectorAll('#lkd i');for(var i=0;i<4;i++){d[i].classList.toggle('on',i<buf.length);if(i<buf.length&&oa[i]){d[i].querySelector('use').setAttribute('href','#'+oa[i][0]);d[i].style.setProperty('--r',oa[i][1]+'deg')}}}
 function err(m){$('#lke').textContent=m||''}
 function show(m,o){o=o||{};mode=m;buf='';tmp=o.keep?tmp:'';busy=false;cov=false;$('#lkt').textContent=T[m][0];var sub=T[m][1],c=rd();$('#lks').textContent=sub;if((m=='set1'||m=='reset')&&!hasB())$('#lks').textContent=sub+'. Tanpa tanggal lahir di Profil, PIN tidak bisa dipulihkan kalau lupa.';err(o.msg);$('.lk-d').className='lk-d';var x=$('.lk-x');x.hidden=!(m=='set1'||m=='set2'||m=='old'||m=='off');el.querySelector('.lk-fg').style.visibility=m=='unlock'?'visible':'hidden';el.classList.remove('lk-cv');$('#lkr').classList.remove('show');render();el.classList.add('show')}
 function hasB(){try{return !!(prof&&prof.b)}catch(e){return false}}
-function settle(){el.classList.remove('lk-go');el.classList.add('lk-pre');var last='',n=0,t0=Date.now(),vv=window.visualViewport;(function tick(){if(!el.classList.contains('lk-pre'))return;var k=Math.round(window.innerHeight)+'|'+Math.round(window.innerWidth)+'|'+(vv?Math.round(vv.height):0);if(k===last)n++;else{n=0;last=k}if(n>=6||Date.now()-t0>600){el.classList.remove('lk-pre');void el.offsetWidth;el.classList.add('lk-go');return}requestAnimationFrame(tick)})()}
+var IP=/iPhone|iPod/.test(navigator.userAgent),rt=null;
+if(IP){el.classList.add('lk-ip');el.style.setProperty('--sh',(screen.height||844)+'px')}
+if((IP?(screen.height||844):innerHeight)<=720)el.classList.add('lk-sm');
+function settle(){clearTimeout(rt);el.classList.remove('lk-go');el.classList.add('lk-pre');rt=setTimeout(function(){el.classList.remove('lk-pre');void el.offsetWidth;el.classList.add('lk-go')},IP?550:120)}
 function lockApp(){locked=true;H.classList.add('lk-on');show('unlock');cnt();settle()}
 function unlockApp(){locked=false;H.classList.remove('lk-on');el.classList.remove('show','lk-cv');buf=''}
 function close(){el.classList.remove('show');buf='';var f=cb;cb=null;if(f)try{f()}catch(e){}}
