@@ -2,7 +2,7 @@
 <html lang="id"><head><meta charset="utf-8">
 <style>html.bt-on,html.bt-on body{background:#3b110f!important;background-image:none!important}</style>
 <script>document.documentElement.className+=" bt-on";try{var _d=new Date(),_k=_d.getFullYear()+"-"+(_d.getMonth()+1)+"-"+_d.getDate();if(localStorage.getItem("larik-wl-day")===_k)document.documentElement.className+=" wl-skip"}catch(e){}</script>
-<style>html.wl-skip #wl{display:none!important}html.lk-on body>*:not(#lk){visibility:hidden!important}</style>
+<style>html.wl-skip #wl{display:none!important}html.lk-on body>*:not(#lk){visibility:hidden!important}html.lk-on,html.lk-on body{background:#3b110f!important}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Larik</title>
 <meta name="description" content="Larik: buku harian pribadi dan scrapbook digital. Datamu tersimpan di perangkatmu sendiri.">
@@ -14,17 +14,17 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1290x2796.png">
-<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1320x2868.png">
-<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1179x2556.png">
-<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1206x2622.png">
-<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1284x2778.png">
-<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1170x2532.png">
-<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1125x2436.png">
-<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1242x2688.png">
-<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/s-828x1792.png">
-<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/s-1242x2208.png">
-<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/s-750x1334.png">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1290x2796.png">
+<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1320x2868.png">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1179x2556.png">
+<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1206x2622.png">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1284x2778.png">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1170x2532.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1125x2436.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1242x2688.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="splash/s-828x1792.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash/s-1242x2208.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="splash/s-750x1334.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script src="local-runtime.js"></script>
 <script>try{var t=localStorage.getItem("larik-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}try{if(localStorage.getItem("larik-lock"))document.documentElement.className+=" lk-on"}catch(e){}</script>
@@ -539,7 +539,7 @@ nav{padding-bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 #lk{display:none;position:fixed;inset:0;z-index:200;color:#f5ead9;background:radial-gradient(120% 80% at 50% 0%,#6a201b 0%,#4a1714 55%,#3b110f 100%);font-family:'Newsreader',Georgia,serif;-webkit-user-select:none;user-select:none;touch-action:manipulation;overflow:hidden}
 #lk.show{display:block}
 #lk::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.5;background:radial-gradient(circle at 15% 85%,#e8836f22 0,#0000 40%),radial-gradient(circle at 90% 10%,#d9a44122 0,#0000 35%)}
-.lk-in{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;padding:calc(20px + env(safe-area-inset-top,0px)) 24px calc(18px + env(safe-area-inset-bottom,0px))}
+.lk-in{transition:opacity .25s ease;position:relative;height:100%;display:flex;flex-direction:column;align-items:center;padding:calc(20px + env(safe-area-inset-top,0px)) 24px calc(18px + env(safe-area-inset-bottom,0px))}
 .lk-lg{font:700 12px 'Space Mono',ui-monospace,monospace;letter-spacing:.32em;opacity:.8;padding-top:6px}
 .lk-x{position:absolute;left:18px;top:calc(14px + env(safe-area-inset-top,0px));width:40px;height:40px;border-radius:50%;border:0;background:#f5ead91a;color:#f5ead9;font-size:16px;padding:0}
 .lk-mid{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px 0}
@@ -572,7 +572,7 @@ nav{padding-bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 .lk-rc h3{font:500 24px 'Newsreader',Georgia,serif;margin:0}.lk-rc p{margin:0;font:400 12px/1.6 'Space Mono',ui-monospace,monospace;opacity:.75;max-width:300px}
 .lk-rc input{width:100%;max-width:260px;padding:13px;border-radius:14px;border:1px solid #f5ead955;background:#f5ead914;color:#f5ead9;font:400 16px 'Space Mono',ui-monospace,monospace;text-align:center;color-scheme:dark}
 .lk-rc .lk-go{width:100%;max-width:260px;border:0;border-radius:999px;background:#f5ead9;color:#4a1714;padding:14px;font:700 12px 'Space Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 4px 0 #0000003d}
-#lk.lk-cv .lk-lg{visibility:hidden}.lk-cvm{display:none;position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font:700 22px 'Space Mono',ui-monospace,monospace;letter-spacing:.5em;padding-left:.5em;opacity:.85}#lk.lk-cv .lk-cvm{display:block}
+#lk.lk-pre .lk-in{opacity:0}#lk.lk-cv .lk-lg{visibility:hidden}.lk-cvm{display:none;position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font:700 22px 'Space Mono',ui-monospace,monospace;letter-spacing:.5em;padding-left:.5em;opacity:.85}#lk.lk-cv .lk-cvm{display:block}
 #lk.lk-cv .lk-d,#lk.lk-cv .lk-pad,#lk.lk-cv .lk-fg,#lk.lk-cv .lk-s,#lk.lk-cv .lk-e,#lk.lk-cv h2,#lk.lk-cv .lk-x{visibility:hidden}
 @media(max-height:720px){.lk-k{width:64px;height:64px;font-size:24px}.lk-pad{grid-template-columns:repeat(3,64px);gap:6px 18px}.lk-d{margin:16px 0 4px}}
 @media(prefers-reduced-motion:reduce){.lk-d.lk-sh{animation:none}}
@@ -600,7 +600,8 @@ function render(){var d=el.querySelectorAll('#lkd i');for(var i=0;i<4;i++){d[i].
 function err(m){$('#lke').textContent=m||''}
 function show(m,o){o=o||{};mode=m;buf='';tmp=o.keep?tmp:'';busy=false;cov=false;$('#lkt').textContent=T[m][0];var sub=T[m][1],c=rd();$('#lks').textContent=sub;if((m=='set1'||m=='reset')&&!hasB())$('#lks').textContent=sub+'. Tanpa tanggal lahir di Profil, PIN tidak bisa dipulihkan kalau lupa.';err(o.msg);$('.lk-d').className='lk-d';var x=$('.lk-x');x.hidden=!(m=='set1'||m=='set2'||m=='old'||m=='off');el.querySelector('.lk-fg').style.visibility=m=='unlock'?'visible':'hidden';el.classList.remove('lk-cv');$('#lkr').classList.remove('show');render();el.classList.add('show')}
 function hasB(){try{return !!(prof&&prof.b)}catch(e){return false}}
-function lockApp(){locked=true;H.classList.add('lk-on');show('unlock');cnt()}
+function settle(){el.classList.add('lk-pre');var last='',n=0,t0=Date.now(),vv=window.visualViewport;(function tick(){if(!el.classList.contains('lk-pre'))return;var k=Math.round(window.innerHeight)+'|'+Math.round(window.innerWidth)+'|'+(vv?Math.round(vv.height):0);if(k===last)n++;else{n=0;last=k}if(n>=12||Date.now()-t0>1000){el.classList.remove('lk-pre');return}requestAnimationFrame(tick)})()}
+function lockApp(){locked=true;H.classList.add('lk-on');show('unlock');cnt();settle()}
 function unlockApp(){locked=false;H.classList.remove('lk-on');el.classList.remove('show','lk-cv');buf=''}
 function close(){el.classList.remove('show');buf='';var f=cb;cb=null;if(f)try{f()}catch(e){}}
 function cnt(){clearInterval(tm);var f=fl(),r=Math.ceil(((f.u||0)-Date.now())/1000);if(r>0&&mode=='unlock'){err('Terlalu banyak percobaan. Coba lagi dalam '+r+' detik.');tm=setInterval(function(){var q=Math.ceil(((fl().u||0)-Date.now())/1000);if(q<=0){clearInterval(tm);err('')}else err('Terlalu banyak percobaan. Coba lagi dalam '+q+' detik.')},1000)}}
@@ -615,7 +616,7 @@ el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)r
 document.addEventListener('keydown',function(e){if(!el.classList.contains('show'))return;if(/^\d$/.test(e.key))press(e.key);else if(e.key=='Backspace')back();else if(e.key=='Escape'&&!locked&&!$('.lk-x').hidden)close()});
 function recov(){var c=rd(),r=$('#lkr');if(c&&c.r){r.innerHTML='<h3>Lupa PIN?</h3><p>Masukkan tanggal lahir yang kamu isi di Profil, lalu buat PIN baru.</p><input type="date" id="lkb" aria-label="Tanggal lahir"><p id="lkre" style="color:#e8836f;min-height:18px"></p><button type="button" class="lk-go" id="lkg">Lanjut</button><button type="button" class="lk-ln" id="lkv">Kembali</button>'}else{r.innerHTML='<h3>PIN belum bisa dipulihkan</h3><p>Tanggal lahir belum terisi di Profil saat PIN dibuat, jadi Larik tidak punya cara memastikan ini kamu. Satu-satunya jalan adalah menghapus data Larik lewat pengaturan browser (data situs web), dan catatan di perangkat ini ikut hilang.</p><button type="button" class="lk-ln" id="lkv">Kembali</button>'}r.classList.add('show');r.onclick=async function(e){var b=e.target.closest('button');if(!b)return;if(b.id=='lkv')r.classList.remove('show');if(b.id=='lkg'){var v=r.querySelector('#lkb').value;if(!v){r.querySelector('#lkre').textContent='Isi tanggalnya dulu.';return}var ok=await hx('r:'+v,c.s)==c.r;if(!ok){r.querySelector('#lkre').textContent='Tanggalnya belum cocok.';return}fw(null);r.classList.remove('show');show('reset',{})}}}
 function hideCover(){if(!cov)return;cov=false;el.classList.remove('lk-cv')}
-function onHide(){var c=rd();if(!c||locked||mode!='unlock'&&el.classList.contains('show')||cov)return;hid=Date.now();cov=true;H.classList.add('lk-on');el.classList.add('show','lk-cv')}
+function onHide(){var c=rd();if(!c||locked||mode!='unlock'&&el.classList.contains('show')||cov)return;hid=Date.now();cov=true;el.classList.remove('lk-pre');H.classList.add('lk-on');el.classList.add('show','lk-cv')}
 function onShow(){if(!cov)return;var c=rd();if(!c){cov=false;H.classList.remove('lk-on');el.classList.remove('show','lk-cv');return}if(c.t==0||Date.now()-hid>=c.t*1000){cov=false;lockApp()}else{cov=false;H.classList.remove('lk-on');el.classList.remove('show','lk-cv')}}
 document.addEventListener('visibilitychange',function(){document.hidden?onHide():onShow()});
 window.addEventListener('pagehide',onHide);window.addEventListener('pageshow',onShow);
