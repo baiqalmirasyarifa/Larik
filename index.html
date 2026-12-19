@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8">
-<style>html.bt-on,html.bt-on body{background:#3b110f!important;background-image:none!important}</style>
+<style>html.bt-on,html.bt-on body{background:var(--bg)!important;background-image:none!important}</style>
 <script>document.documentElement.className+=" bt-on";try{var _d=new Date(),_k=_d.getFullYear()+"-"+(_d.getMonth()+1)+"-"+_d.getDate();if(localStorage.getItem("larik-wl-day")===_k)document.documentElement.className+=" wl-skip"}catch(e){}</script>
 <style>html.wl-skip #wl{display:none!important}html.lk-on body>*:not(#lk){visibility:hidden!important}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
@@ -412,7 +412,7 @@ nav{padding-bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 .ed #app>.row{margin-left:-18px;margin-right:-18px;padding:12px 18px max(12px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 </style>
 <style id="boot-css">
-#boot{position:fixed;left:0;right:0;top:-200px;bottom:-200px;z-index:100;color:#f5ead9;background:linear-gradient(180deg,#6a201b 0,#4a1714 45%,#3b110f 100%);transition:opacity .3s ease,visibility .3s}
+#boot{position:fixed;left:0;right:0;top:-200px;bottom:-200px;z-index:100;color:var(--ac);background:var(--bg);transition:opacity .3s ease,visibility .3s}
 #boot .boot-in{position:absolute;left:0;right:0;top:calc(200px + var(--sh,844px)*.46 - 40px);display:flex;flex-direction:column;align-items:center}
 #boot.off{opacity:0;visibility:hidden;pointer-events:none}
 #boot .boot-t{font:400 64px/1 'Newsreader',Georgia,serif;letter-spacing:.5px;animation:bt-in .7s ease-out both}
@@ -422,7 +422,7 @@ nav{padding-bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 14px))}
 @keyframes bt-in{from{opacity:0;transform:translateY(6px)}}
 @keyframes bt-line{0%{stroke-dashoffset:190;opacity:1}55%{stroke-dashoffset:0;opacity:1}85%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:190;opacity:0}}
 @keyframes bt-pulse{50%{opacity:.45}}
-@media(prefers-reduced-motion:reduce){#boot .boot-t,#boot path,#boot .boot-s{animation:none}html.wl-skip #boot{background:var(--bg);color:var(--ac)}#boot path{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){#boot .boot-t,#boot path,#boot .boot-s{animation:none}html#boot path{stroke-dashoffset:0}}
 </style>
 <style id="riwayat-css">
 .bk-n{margin:12px 0 0;padding:12px 14px;border:1.5px dashed var(--ln);border-radius:14px;background:var(--cd);font-size:12px;line-height:1.6}
