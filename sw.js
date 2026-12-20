@@ -1,4 +1,4 @@
-var V = 'larik-v42', FONTS = 'larik-fonts';
+var V = 'larik-v44', FONTS = 'larik-fonts';
 var PRE = ['./', 'index.html', 'local-runtime.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 
 self.addEventListener('install', function (e) {
